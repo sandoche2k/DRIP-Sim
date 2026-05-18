@@ -8,7 +8,7 @@ from cryptography.exceptions import InvalidSignature
 
 # ← Legitimate DNS server
 DNS_SERVER = "141.227.148.117"
-DNS_PORT   = 53
+DNS_PORT   = 5353
 ZONE       = "drip.test"
 
 HHIT_LABEL_MAP = {
